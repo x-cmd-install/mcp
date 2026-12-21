@@ -32,7 +32,7 @@ Total: **27,292** lines of code across **129** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,515 · **Forks**: 618 · **Open issues**: 188 · **Contributors**: 2
+- **Stars**: 7,523 · **Forks**: 618 · **Open issues**: 188 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -42,12 +42,12 @@ Total: **27,292** lines of code across **129** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 4 | 0 | 4 | 1 |
-| last60d | 2026-10-21 | 0 | 0 | 7 | 8 | 7 | 35 |
-| 90d | 2026-09-21 | 0 | 0 | 7 | 11 | 7 | 35 |
-| last180d | 2026-06-23 | 0 | 0 | 7 | 20 | 7 | 35 |
-| 360d | 2025-12-25 | 0 | 0 | 7 | 50 | 7 | 35 |
-| last720d | 2024-12-30 | 0 | 0 | 7 | 181 | 7 | 41 |
+| 30d | 2026-11-21 | 0 | 0 | 4 | 0 | 4 | 1 |
+| last60d | 2026-10-22 | 0 | 0 | 7 | 8 | 7 | 30 |
+| 90d | 2026-09-22 | 0 | 0 | 7 | 11 | 7 | 35 |
+| last180d | 2026-06-24 | 0 | 0 | 7 | 20 | 7 | 35 |
+| 360d | 2025-12-26 | 0 | 0 | 7 | 50 | 7 | 35 |
+| last720d | 2024-12-31 | 0 | 0 | 7 | 181 | 7 | 41 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for mcp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:00:15Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:39:25Z._
