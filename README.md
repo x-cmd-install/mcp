@@ -14,11 +14,11 @@ x install mcp
 
 ## Code insight
 
-Total: **27,470** lines of code across **130** files in the top 5 languages.
+Total: **27,463** lines of code across **130** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 22,437 | 1,496 | 1,614 | 111 |
+| TypeScript | 22,430 | 1,496 | 1,614 | 111 |
 | Yaml | 4,132 | 1 | 1,078 | 2 |
 | Tsx | 565 | 29 | 44 | 6 |
 | Json | 234 | 0 | 0 | 10 |
@@ -32,22 +32,22 @@ Total: **27,470** lines of code across **130** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,552 · **Forks**: 620 · **Open issues**: 189 · **Contributors**: 2
+- **Stars**: 7,554 · **Forks**: 620 · **Open issues**: 189 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 8 · **Closed issues**: 181 · **Open issues**: 8 · **Commits**: 43
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 9 · **Closed issues**: 181 · **Open issues**: 8 · **Commits**: 45
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 5 | 0 | 4 | 3 |
-| last60d | 2026-10-28 | 0 | 0 | 8 | 6 | 8 | 32 |
-| 90d | 2026-09-28 | 0 | 0 | 8 | 11 | 8 | 37 |
-| last180d | 2026-06-30 | 0 | 0 | 8 | 20 | 8 | 37 |
-| 360d | 2026-01-01 | 0 | 0 | 8 | 50 | 8 | 37 |
-| last720d | 2025-01-06 | 0 | 0 | 8 | 181 | 8 | 43 |
+| 30d | 2026-11-28 | 0 | 0 | 6 | 0 | 4 | 5 |
+| last60d | 2026-10-29 | 0 | 0 | 9 | 5 | 8 | 17 |
+| 90d | 2026-09-29 | 0 | 0 | 9 | 11 | 8 | 39 |
+| last180d | 2026-07-01 | 0 | 0 | 9 | 20 | 8 | 39 |
+| 360d | 2026-01-02 | 0 | 0 | 9 | 50 | 8 | 39 |
+| last720d | 2025-01-07 | 0 | 0 | 9 | 181 | 8 | 45 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for mcp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:45:34Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:31:00Z._
