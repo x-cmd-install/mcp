@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:53:45Z
+  collectedAt: 2027-01-02T06:12:18Z
 timeline:
   created: 2025-03-28
   lastCommit: 2026-12-29
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 7576
+  star: 7578
   watcher: 20
-  fork: 622
+  fork: 623
   release: 0
   contributor: 2
   pullRequest: 44
@@ -30,31 +30,31 @@ language:
 totalBytes: 962913
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 6
+    openPR: 5
     closedIssue: 0
-    openIssue: 4
+    openIssue: 3
     commit: 7
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 8
-    closedIssue: 2
+    closedIssue: 1
     openIssue: 8
     commit: 19
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 10
-    closedIssue: 11
+    closedIssue: 10
     openIssue: 8
     commit: 41
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 10
@@ -62,7 +62,7 @@ recent:
     openIssue: 8
     commit: 41
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
     openPR: 10
@@ -70,7 +70,7 @@ recent:
     openIssue: 8
     commit: 41
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
     openPR: 10
@@ -86,7 +86,7 @@ total:
   commit: 47
 ---
 path: /home/runner/.x-repo/github.com/BrowserMCP/mcp
-collectedAt: 2027-01-01T06:53:45Z
+collectedAt: 2027-01-02T06:12:19Z
 loc:
   TypeScript:
     code: 22842
